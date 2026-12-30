@@ -168,3 +168,6 @@ Update the file names in this structure if your actual files use different names
 ## Conclusion
 
 This project demonstrates a data analysis workflow using Python and Power BI, from data inspection and preparation to exploratory analysis, visualization, and reporting.
+
+Author 
+Deko Ahmed Mohamed
